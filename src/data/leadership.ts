@@ -20,7 +20,7 @@ export const leadershipRoles: LeadershipItem[] = [
     role: 'PR and Sponsorship Co-Lead',
     organization: 'Enyugma 2026',
     institution: 'IIIT Bhagalpur',
-    period: '2026',
+    period: 'Enyugma 2026',
     accent: '#22D3EE',
     summary:
       'Co-led public relations and sponsorship outreach for Enyugma 2026, engaging brands, local partners, and media to coordinate collaborations and event support.',
